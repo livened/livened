@@ -6,9 +6,7 @@
 </p>
 
 <p style="font-size: 1.1rem; max-width: 800px;">
-  behind <strong>YBN</strong> — 170k+ players, 25000+ customers<br>
-  built <strong>EZ Anti-Cheat</strong> — stops things before they happen.<br>
-  if it runs on a FiveM server, chances are i’ve touched it.
+  </strong>if it runs on a FiveM server, chances are i’ve touched it.</strong>
 </p>
 
 <p style="font-size: 1.1rem; max-width: 800px;">
